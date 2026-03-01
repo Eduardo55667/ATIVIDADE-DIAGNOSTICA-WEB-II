@@ -1,0 +1,169 @@
+<!doctype html>
+<!--A organização do codigo esta sendo feita atraves da extensao prettier-->
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cia do nerd</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Menu lateral-->
+    <nav class="menu">
+      <i
+        class="bi bi-house-door-fill"
+        data-bs-toggle="tooltip"
+        data-bs-title="Inicio"
+      ></i>
+      <i
+        class="bi bi-search"
+        data-bs-toggle="tooltip"
+        data-bs-title="Pesquisar"
+      ></i>
+      <i
+        class="bi bi-plus-circle-fill"
+        data-bs-toggle="tooltip"
+        data-bs-title="Novo Post"
+      ></i>
+      <i
+        class="bi bi-moon-stars-fill"
+        id="btnModo"
+        data-bs-toggle="tooltip"
+        data-bs-title="Modo Escuro"
+      ></i>
+      <i
+        class="bi bi-person-circle"
+        data-bs-toggle="tooltip"
+        data-bs-title="Meu Perfil"
+      ></i>
+    </nav>
+
+    <main class="conteudo">
+      <!-- Perfil principal -->
+      <section class="card p-3 mb-4 position-relative">
+        <button class="btn btn-sm btn-outline-dark btnPerfil">
+          Meu Perfil
+        </button>
+        <div class="d-flex align-items-center">
+          <img src="img/fotoperfil.jpg" class="foto me-3" />
+          <div>
+            <strong>Eduardo Gomes</strong><br />
+            <span class="text-muted">@eduardo</span>
+          </div>
+        </div>
+      </section>
+      <!--Parte adicionar comentario-->
+      <!-- Criar Post -->
+      <div class="criar-post card p-3">
+        <input
+          type="text"
+          class="form-control inputCriarPost"
+          placeholder="Escreva o que você está pensando..."
+        />
+        <button class="btn btn-primary mt-2 btnPublicar">Publicar</button>
+      </div>
+      <!-- Postagens -->
+      <div class="post shadow-sm p-3 mb-3">
+        <!--Postagem 1-->
+        <div class="d-flex align-items-center mb-2">
+          <img src="img/fotodeperfilgojo.webp" class="fotopost me-2" />
+          <strong>@Satoro Gojo</strong>
+        </div>
+        <p>Se não fosse o roteiro eu teria ganhado, sukuna é buxa</p>
+
+        <button class="btn btn-sm btn-outline-primary curtir">
+          <i class="bi bi-hand-thumbs-up"></i> Curtir
+          <span class="contador">0</span>
+        </button>
+
+        <button class="btn btn-sm btn-outline-secondary comentar">
+          Comentar
+        </button>
+
+        <div class="comentarios d-none mt-2">
+          <div>
+            <small><strong>@sukuna</strong><br />Chora Gojo</small>
+          </div>
+          <input
+            type="text"
+            class="form-control comentarioInput mt-2"
+            placeholder="Escreva um comentario"
+          />
+          <button class="btn btn-primary btn-sm enviar mt-1">Enviar</button>
+        </div>
+      </div>
+      <!--Postagem 2-->
+      <div class="post shadow-sm p-3 mb-3">
+        <div class="d-flex align-items-center mb-2">
+          <img src="img/fotodeperfilsaitama.webp" class="fotopost me-2" />
+          <strong>@Saitama</strong>
+        </div>
+        <p>Apenas um soco de novo nãooooooooooooooo</p>
+
+        <button class="btn btn-sm btn-outline-primary curtir">
+          <i class="bi bi-hand-thumbs-up"></i> Curtir
+          <span class="contador">0</span>
+        </button>
+
+        <button class="btn btn-sm btn-outline-secondary comentar">
+          Comentar
+        </button>
+
+        <div class="comentarios d-none mt-2">
+          <div>
+            <small
+              ><strong>@King</strong><br />Esse é o peso de ser o mais
+              forte</small
+            >
+          </div>
+          <input
+            type="text"
+            class="form-control comentarioInput mt-2"
+            placeholder="Escreva um comentario"
+          />
+          <button class="btn btn-primary btn-sm enviar mt-1">Enviar</button>
+        </div>
+      </div>
+      <!--Postagem 3 -->
+      <div class="post shadow-sm p-3 mb-3">
+        <div class="d-flex align-items-center mb-2">
+          <img src="img/fotodeperfilgoku.png" class="fotopost me-2" />
+          <strong>@Goku</strong>
+        </div>
+        <p>Eu sou o mais forte de todos os animes</p>
+
+        <button class="btn btn-sm btn-outline-primary curtir">
+          <i class="bi bi-hand-thumbs-up"></i> Curtir
+          <span class="contador">0</span>
+        </button>
+
+        <button class="btn btn-sm btn-outline-secondary comentar">
+          Comentar
+        </button>
+
+        <div class="comentarios d-none mt-2">
+          <div>
+            <small><strong>@Saitama</strong><br />Nem nos seus sonhos</small>
+          </div>
+          <input
+            type="text"
+            class="form-control comentarioInput mt-2"
+            placeholder="Escreva um comentario"
+          />
+          <button class="btn btn-primary btn-sm enviar mt-1">Enviar</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

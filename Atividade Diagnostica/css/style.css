@@ -1,0 +1,142 @@
+body {
+  background-color: #f5f5f5;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Menu Lateral */
+.menu {
+  width: 80px;
+  height: 100vh;
+  background-color: #212529;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.menu i {
+  font-size: 24px;
+  color: white;
+  margin: 20px 0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu i:hover {
+  color: #198754;
+}
+/*Botoes*/
+.btnPerfil {
+  background-color: blue;
+  color: whitesmoke;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 3px 8px;
+  font-size: 12px;
+}
+.btnPublicar {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 3px 10px;
+  font-size: 13px;
+  border: none;
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.conteudo {
+  margin-left: 100px;
+  padding: 20px;
+}
+
+/* Fotos de perfil */
+.foto {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+/* Posts */
+.post {
+  padding: 15px;
+  border-radius: 10px;
+  background: white;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+/* Fotos dos posts */
+.fotopost {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post input[type="text"] {
+  border: 1px solid black;
+  outline: none;
+  box-shadow: none;
+}
+/* Campo para comentar */
+.comentarioInput {
+  color: black;
+  border: 1px solid black;
+}
+
+/* Modo escuro */
+.dark {
+  background-color: #121212;
+  color: white;
+}
+
+.dark .card,
+.dark .post {
+  background-color: #1f1f1f;
+  color: white;
+}
+
+.dark .menu {
+  background-color: black;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 992px) {
+  .menu {
+    width: 100%;
+    height: 70px;
+    flex-direction: row;
+    justify-content: space-around;
+    bottom: 0;
+    top: auto;
+  }
+
+  .conteudo {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 10px;
+  }
+  .btnPublicar {
+    position: relative;
+  }
+  .post,
+  .conteudo .card,
+  .post .comentarios input,
+  .post .comentarios button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .criar-post {
+    max-width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+  }
+}
